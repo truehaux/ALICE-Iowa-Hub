@@ -1,0 +1,13 @@
+{
+  "name": "iowa-alice-hub",
+  "version": "1.0.0",
+  "description": "Password-protected Iowa ALICE Resource Hub",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
