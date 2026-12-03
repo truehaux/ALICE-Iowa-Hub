@@ -1,0 +1,18 @@
+# Render Blueprint: password-protected Iowa ALICE Resource Hub.
+# The site files live in iowa-alice-hub/; server.js serves them behind HTTP Basic Auth.
+services:
+  - type: web
+    name: alice-iowa-hub-secure
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /healthz
+    autoDeploy: true
+    envVars:
+      - key: HUB_PASSWORD
+        sync: false   # Render asks for this value when you create the Blueprint. It is never stored in git.
+      - key: HUB_USER
+        sync: false   # Optional. Leave blank to accept any username.
+      - key: NODE_VERSION
+        value: "20"
