@@ -2,7 +2,7 @@
 # The site files live in iowa-alice-hub/; server.js serves them behind HTTP Basic Auth.
 services:
   - type: web
-    name: alice-iowa-hub-secure
+    name: alice-iowa-hub
     runtime: node
     plan: free
     buildCommand: npm install
