@@ -16,12 +16,10 @@ The site itself is `iowa-alice-hub/index.html`. `server.js` serves it behind a s
 
 ## Set up on Render (one time)
 
-1. In Render, choose **New > Blueprint** and connect this repository. Render reads `render.yaml` and creates a **web service** named `alice-iowa-hub-secure` on the free plan.
-2. When Render asks for `HUB_PASSWORD`, enter the shared password. Leave `HUB_USER` blank unless you want a required username.
-3. Click **Apply**. The site will be at `https://alice-iowa-hub-secure.onrender.com` (Render shows the exact address).
-4. **Turn off the old public site.** The existing static site (`alice-iowa-hub.onrender.com`) is still public until you suspend or delete it: open it in Render, then **Settings > Suspend Service** (or **Delete**).
-
-Optional: to keep the old address, delete the old static site first, then rename the new service to `alice-iowa-hub` under **Settings > Name**. Render may still assign a different `.onrender.com` address if the old one is not released; a custom domain avoids that.
+1. **Free the old name first.** The original public static site is also called `alice-iowa-hub`. In Render, open it and choose **Settings > Delete Service**. (Deleting it also takes the public copy offline.)
+2. Choose **New > Blueprint** and connect this repository. Render reads `render.yaml` and creates a **web service** named `alice-iowa-hub` on the free plan.
+3. When Render asks for `HUB_PASSWORD`, enter the shared password. Leave `HUB_USER` blank unless you want a required username.
+4. Click **Apply**. The site will be at `https://alice-iowa-hub.onrender.com` if Render has released the old address; otherwise Render adds a short suffix, and you can use a custom domain to keep a stable address.
 
 ## Change the password
 
